@@ -3,6 +3,7 @@ __pycache__/
 .DS_Store
 .ipynb_checkpoints/
 runs/
+/dataset/public/
 .env
 dataset/labels/*.cache
 /yolo26n.pt

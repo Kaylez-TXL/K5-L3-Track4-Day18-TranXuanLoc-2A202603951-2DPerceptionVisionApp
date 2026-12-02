@@ -1,0 +1,10 @@
+Kết quả test: Accuracy = 0.583333
+Ảnh: 240. Đúng: 140. Từ chối: 51. Ngưỡng: 0.55.
+Tỷ lệ trả kết quả: 0.787500.
+Accuracy tính ảnh từ chối là ảnh chưa trả đúng cặp từ.
+Hàng là nhãn thật, cột là nhãn app trả về.
+actual	backpack	ballpen	eraser	pencil	unrecognized
+backpack	61	1	0	1	2
+ballpen	3	25	2	2	12
+eraser	0	0	16	0	1
+pencil	4	25	11	38	36

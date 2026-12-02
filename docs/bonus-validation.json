@@ -1,0 +1,76 @@
+{
+  "model": {
+    "C": 0.003,
+    "class_weight": "balanced",
+    "max_iter": 1000,
+    "threshold": 0.55
+  },
+  "training_images": 1256,
+  "training_examples_per_variant": 3768,
+  "training_views_replaced_with_context": 1248,
+  "validation_images": 303,
+  "validation_classes": {
+    "backpack": 46,
+    "ballpen": 91,
+    "eraser": 24,
+    "pencil": 142
+  },
+  "runs": {
+    "baseline": {
+      "tight_validation": {
+        "images": 303,
+        "top1_correct": 204,
+        "correct_answers": 158,
+        "wrong_answers": 48,
+        "rejected": 97,
+        "correct_by_class": {
+          "backpack": 40,
+          "ballpen": 40,
+          "eraser": 19,
+          "pencil": 59
+        }
+      },
+      "context_validation": {
+        "images": 303,
+        "top1_correct": 140,
+        "correct_answers": 106,
+        "wrong_answers": 106,
+        "rejected": 91,
+        "correct_by_class": {
+          "backpack": 35,
+          "ballpen": 12,
+          "eraser": 7,
+          "pencil": 52
+        }
+      }
+    },
+    "context": {
+      "tight_validation": {
+        "images": 303,
+        "top1_correct": 185,
+        "correct_answers": 144,
+        "wrong_answers": 64,
+        "rejected": 95,
+        "correct_by_class": {
+          "backpack": 40,
+          "ballpen": 28,
+          "eraser": 19,
+          "pencil": 57
+        }
+      },
+      "context_validation": {
+        "images": 303,
+        "top1_correct": 152,
+        "correct_answers": 105,
+        "wrong_answers": 87,
+        "rejected": 111,
+        "correct_by_class": {
+          "backpack": 38,
+          "ballpen": 16,
+          "eraser": 11,
+          "pencil": 40
+        }
+      }
+    }
+  }
+}

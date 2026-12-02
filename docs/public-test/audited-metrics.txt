@@ -1,0 +1,7 @@
+Đối chiếu public test sau khi rà ảnh gần trùng.
+Thống kê lại dự đoán đã lưu, giữ nguyên model, ngưỡng 0,55 và nhãn nguồn.
+Bỏ hai ảnh cắt từ ảnh nguồn gần trùng validation. Không bỏ ảnh vì dự đoán sai.
+Ảnh: 238. Đúng: 138. Sai: 49. Từ chối: 51.
+Accuracy: 0.579832.
+Rà nhãn thị giác: 199 ảnh phù hợp sơ bộ, 41 ảnh chưa xác nhận chắc.
+Chỉ rà hai điều kiện lọc ứng viên nên vẫn có thể còn ảnh gần trùng.

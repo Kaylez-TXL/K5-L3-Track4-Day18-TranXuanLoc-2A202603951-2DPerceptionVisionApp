@@ -1,0 +1,33 @@
+﻿file,split,class,environment
+test/ballpen/ballpen_den1.jpg,test,ballpen,Nền đen
+test/ballpen/ballpen_den2.jpg,test,ballpen,Nền đen
+test/ballpen/ballpen_hoatiet1.jpg,test,ballpen,Nền họa tiết tối
+test/ballpen/ballpen_hoatiet2.jpg,test,ballpen,Nền họa tiết tối
+test/ballpen/ballpen_sang1.jpg,test,ballpen,"Đèn sáng, có giấy cạnh đồ vật"
+test/ballpen/ballpen_sang2.jpg,test,ballpen,"Đèn sáng, có giấy cạnh đồ vật"
+test/ballpen/ballpen_toi1.jpg,test,ballpen,"Tắt đèn, thiếu sáng"
+test/ballpen/ballpen_toi2.jpg,test,ballpen,"Tắt đèn, thiếu sáng"
+test/eraser/eraser_den1.jpg,test,eraser,Nền đen
+test/eraser/eraser_den2.jpg,test,eraser,Nền đen
+test/eraser/eraser_hoatiet1.jpg,test,eraser,Nền họa tiết tối
+test/eraser/eraser_hoatiet2.jpg,test,eraser,Nền họa tiết tối
+test/eraser/eraser_sang1.jpg,test,eraser,"Đèn sáng, có giấy cạnh đồ vật"
+test/eraser/eraser_sang2.jpg,test,eraser,"Đèn sáng, có giấy cạnh đồ vật"
+test/eraser/eraser_toi1.jpg,test,eraser,"Tắt đèn, thiếu sáng"
+test/eraser/eraser_toi2.jpg,test,eraser,"Tắt đèn, thiếu sáng"
+test/pencil/pencil_den1.jpg,test,pencil,Nền đen
+test/pencil/pencil_den2.jpg,test,pencil,Nền đen
+test/pencil/pencil_hoatiet1.jpg,test,pencil,Nền họa tiết tối
+test/pencil/pencil_hoatiet2.jpg,test,pencil,Nền họa tiết tối
+test/pencil/pencil_sang1.jpg,test,pencil,"Đèn sáng, có giấy cạnh đồ vật"
+test/pencil/pencil_sang2.jpg,test,pencil,"Đèn sáng, có giấy cạnh đồ vật"
+test/pencil/pencil_toi1.jpg,test,pencil,"Tắt đèn, thiếu sáng"
+test/pencil/pencil_toi2.jpg,test,pencil,"Tắt đèn, thiếu sáng"
+train/backpack/backpack_hoatiet1.jpg,train,backpack,Nền họa tiết tối
+train/backpack/backpack_hoatiet2.jpg,train,backpack,Nền họa tiết tối
+train/backpack/backpack_phuctap1.jpg,train,backpack,Nền nhiều đồ
+train/backpack/backpack_phuctap2.jpg,train,backpack,Nền nhiều đồ
+train/backpack/backpack_sang1.jpg,train,backpack,Đèn sáng
+train/backpack/backpack_sang2.jpg,train,backpack,Đèn sáng
+train/backpack/backpack_toi1.jpg,train,backpack,"Tắt đèn, thiếu sáng"
+train/backpack/backpack_toi2.jpg,train,backpack,"Tắt đèn, thiếu sáng"

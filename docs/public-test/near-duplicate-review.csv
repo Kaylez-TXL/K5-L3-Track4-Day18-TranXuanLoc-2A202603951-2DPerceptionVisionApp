@@ -1,0 +1,11 @@
+﻿test_dataset,test_source,other_dataset,other_source,other_split,dhash_distance,rgb_mae_24px,review
+office-items,test/images/22i2826_11_jpg.rf.4bf4fc98788551c9785ddbae3a2e9321.jpg,office-items,valid/images/22i-2807_jpg.rf.c1631e0f51e2f48ee52dd5e1e31605d8.jpg,val,0,0.624,near_duplicate
+office-items,test/images/31_jpg.rf.82d866f042418af90b21fe20b573aa4b.jpg,office-items,train/images/13_jpg.rf.2c215cc5a3490e6b6731830b34b20ca5.jpg,train,3,2.442,different_objects_or_color_variants
+office-items,test/images/31_jpg.rf.82d866f042418af90b21fe20b573aa4b.jpg,office-items,train/images/11_jpg.rf.0de6808ea89baf789a39989257604104.jpg,train,3,2.447,different_objects_or_color_variants
+office-items,test/images/22I-2844_18_jpg.rf.0445a0207979acc129db26ceaa395023.jpg,office-items,train/images/22_jpg.rf.811e2b526b9950121273b710aa5564f6.jpg,train,4,2.579,different_objects_or_color_variants
+office-items,test/images/31_jpg.rf.82d866f042418af90b21fe20b573aa4b.jpg,office-items,train/images/8_jpg.rf.eca61292274304d9e4011d4cd997f5dc.jpg,train,0,2.801,different_objects_or_color_variants
+office-items,test/images/31_jpg.rf.82d866f042418af90b21fe20b573aa4b.jpg,office-items,train/images/23_jpg.rf.a1edf89c1be9847ab504a8d29899acb4.jpg,train,1,3.442,different_objects_or_color_variants
+office-items,test/images/31_jpg.rf.82d866f042418af90b21fe20b573aa4b.jpg,office-items,valid/images/32_jpg.rf.8544a78930668a6e2960659770b821da.jpg,val,0,3.959,different_objects_or_color_variants
+office-items,test/images/31_jpg.rf.82d866f042418af90b21fe20b573aa4b.jpg,office-items,train/images/19_png.rf.ca5182071d27bbd69b4a3dd1116c2594.jpg,train,0,4.241,different_objects_or_color_variants
+office-items,test/images/22I-2825_28_jpg.rf.12784e291a8ec10f8a19b168d5c4db85.jpg,office-items,valid/images/22i2956_pencil7_png.rf.53598375d515750c210c84e99ce809a4.jpg,val,3,9.018,different_objects_or_color_variants
+office-items,test/images/22I-2844_18_jpg.rf.0445a0207979acc129db26ceaa395023.jpg,office-items,valid/images/22i2956_ballpoint7_png.rf.86f793463886427f80bd310a41beb0b8.jpg,val,4,9.955,different_objects_or_color_variants
